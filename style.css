@@ -1,0 +1,279 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: #0a0a0f;
+  color: #eaeaea;
+}
+
+body.light-mode {
+  background: #f4f4f9;
+  color: #222;
+}
+
+/* Navbar */
+header {
+  background: rgba(10, 10, 15, 0.9);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #00d9ff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #00d9ff;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Buttons */
+.btn-join, .btn-primary {
+  background: linear-gradient(90deg, #00d9ff, #9d4edd);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn-join:hover, .btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0,217,255,0.6);
+}
+
+.btn-darkmode {
+  background: #222;
+  color: #fff;
+  border: 1px solid #555;
+  padding: 0.6rem 1rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-darkmode:hover {
+  background: #444;
+  box-shadow: 0 0 10px rgba(0,217,255,0.5);
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  text-shadow: 0 0 20px #00d9ff;
+}
+
+.hero span {
+  color: #9d4edd;
+}
+
+.hero p {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+/* Particles */
+#particles-js {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* About Section */
+.about {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.about-img {
+  width: 300px;
+  max-width: 100%;
+  filter: drop-shadow(0 0 20px #9d4edd);
+}
+
+/* Events */
+.events {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.event-card {
+  margin: 1rem auto;
+  padding: 1rem;
+  background: rgba(121, 121, 121, 0.05);
+  border-radius: 12px;
+  max-width: 400px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(24, 120, 139, 0.6);
+}
+
+.event-icon {
+  width: 40px;
+  height: 40px;
+}
+
+/* Contact */
+.contact {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.contact-img {
+  width: 200px;
+  margin-top: 1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(10, 10, 15, 0.9);
+  font-size: 0.9rem;
+}
+
+/* Scroll reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-stagger {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.reveal-stagger.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Social Media Icons */
+.social-icon img {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0) invert(1); /* makes icons white in dark mode */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-icon img:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 6px #00d9ff);
+}
+
+body.light-mode .social-icon img {
+  filter: none; /* show original color icons in light mode */
+}
+.footer {
+  background: #0a0a0a;
+  color: #aaa;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 50px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.footer-socials {
+  margin-top: 10px;
+}
+
+.footer-socials .social-icon img {
+  width: 26px;
+  height: 26px;
+  margin: 0 8px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.footer-socials .social-icon img:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 6px #00d9ff);
+}
+
+body.light-mode .footer-socials .social-icon img {
+  filter: none;
+}
